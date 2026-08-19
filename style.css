@@ -1,0 +1,21 @@
+/* 3 formas para colocar css en html
+por etiqueta, por id y por clase */
+
+/* Ctrl + K + C                 | comentar
+   Ctrl + K + U                 | descomentar
+   Alt + shift + flecha abajo   | duplicar
+   Ctrl + X                     | cortar (borrar)
+   Ctrl + K + F                 | ordenar
+   Ctrl + A                     | seleccionar todo */
+
+h1{
+    color: blue;
+}
+
+#nombre{
+color: cadetblue;
+}
+
+.caja{
+border-style: solid;
+}
